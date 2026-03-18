@@ -12,9 +12,9 @@ To ensure that alerts are sent correctly, be sure to configure the sending rules
 | --- | --- |
 | `Enable SMTP service` | Allows you to enable or disable the SMTP service used to send alert emails. |
 | `SMTP Host` | In this field, indicate the hostname used by your email provider for the SMTP service. <br> If you don't know it, a quick search online will most likely help you to find it. |
-| `SMTP Port` | Indicate the port used by your email provider for the SMTP serivce. <br> If you don't know it, a quick search online will most likely help you to find it. |
-| `SMTP Username` | Indicate your SMTP username. <br> This is usually the part of your email address that comes before the @ symbol. <br> <br> For example, if your email address is "ipaudio-alerts@myradiostation.com", your username is most likely "ipaudio-alerts". |
-| `SMTP Password` | Indicate your SMTP password. <br> This is usually the password you use to log in to your email account. |
+| `SMTP Port` | Indicate the port used by your email provider for the SMTP serivce in this field. <br> If you don't know it, a quick search online will most likely help you to find it. |
+| `SMTP Username` | Indicate your SMTP username in this field. <br> This is usually the part of your email address that comes before the @ symbol. <br> <br> For example, if your email address is "ipaudio-alerts@myradiostation.com", your username is most likely "ipaudio-alerts". |
+| `SMTP Password` | Indicate your SMTP password in this field. <br> This is usually the password you use to log in to your email account. |
 | `Sender Email` | Enter the email address that will be used to send the alerts. |
 | `Use TLS Protocol` | Check this box if you want to use the TLS protocol. <br> Leave it unchecked if you are using the STARTTLS method (which typically uses port 587). |
 | `Delay before sending an alert (seconds)` | Enter the number of seconds to wait before sending an email if an anomaly is detected in one of your sources. <br> This includes the time that has elapsed since the anomaly began. |
