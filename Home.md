@@ -10,4 +10,5 @@ Any quality feedback about regarding other operating systems is welcome!
 
 ## Wiki Sections
 • [Main interface page](https://github.com/LucasGallone/WestBroadcast-Streamer/wiki/Main-interface-page)
+<br>
 <b>More to come... The Wiki is still under construction!</b>
