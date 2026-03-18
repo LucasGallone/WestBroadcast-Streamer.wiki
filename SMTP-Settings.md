@@ -4,7 +4,7 @@ To ensure that alerts are sent correctly, be sure to configure the sending rules
 
 ***
 
-<img src="https://github.com/user-attachments/assets/1b3662df-e2c5-404f-a569-f3b44e002edc" width="600">
+<img src="https://github.com/user-attachments/assets/1b3662df-e2c5-404f-a569-f3b44e002edc" width="850">
 
 ***
 
