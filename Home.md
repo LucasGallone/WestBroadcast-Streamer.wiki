@@ -7,3 +7,7 @@ Here, you will find all the details you need to set up the decoder, as well as i
 This software has been tested on multiple computers running on Windows 10 and Windows 11, with success.
 <br>
 Any quality feedback about regarding other operating systems is welcome!
+
+## Wiki Sections
+• [Main interface page](https://github.com/LucasGallone/WestBroadcast-Streamer/wiki/Main-interface-page)
+<b>More to come... The Wiki is still under construction!</b>
