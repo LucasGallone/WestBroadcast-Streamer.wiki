@@ -18,7 +18,7 @@ To ensure that alerts are sent correctly, be sure to configure the sending rules
 | `Sender Email` | Enter the email address that will be used to send the alerts. |
 | `Use TLS Protocol` | Check this box if you want to use the TLS protocol. <br> Leave it unchecked if you are using the STARTTLS method (which typically uses port 587). |
 | `Delay before sending an alert (seconds)` | Enter the number of seconds to wait before sending an email if an anomaly is detected in one of your sources. <br> This includes the time that has elapsed since the anomaly began. |
-| `Interval betweena alert emails (minutes)` | This rule instructs the decoder to wait for the specified number of minutes before sending a new alert. <br> This prevents you from receiving too many alerts in a short period of time. |
+| `Interval between alert emails (minutes)` | This rule instructs the decoder to wait for the specified number of minutes before sending a new alert. <br> This prevents you from receiving too many alerts in a short period of time. |
 | `Recipients` | This is the list of all the recipients you want to send alerts to. <br> You can specify up to 4 different recipients. |
 
 ***
