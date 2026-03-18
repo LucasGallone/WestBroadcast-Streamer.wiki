@@ -20,6 +20,18 @@ You can force playback of a specific source by clicking the "Force Source" butto
 <br>
 <br>
 The white bars on the VU meters (disabled by default) are indicators that show the maximum dB level reached by the source. 
+<br>
+<br>
+| Sources Status | Description |
+| --- | --- |
+| `PLAYING` | The source is the one currently being played by the decoder and heard through the audio output. |
+| `READY TO PLAY` | The source is functional but not currently in use. It can be played at any time, if necessary. |
+| `BUFFERING...` | The decoder is currently attempting to connect to the source. |
+| `SILENT` | The source is considered silent. The decibel levels are below the configured loss threshold. |
+| `UNREACHABLE` | The source is unplayable. <br> This can mainly occur with an IP stream if the streaming server is down or if there is a loss of network connection. |
+| `FILE NOT FOUND` | Appears if the source type is "Local File" or "Backup Audio Directory" and the backup file cannot be found at the specified path. <br> In this case, make sure you have correctly specified the path to your file. |
+| `NOT CONFIGURED` | The source has not been configured and will therefore never be used automatically. |
+| `STOPPED` | The source has been intentionally stopped by the system. <br> This status may indicate an error with the audio engine. |
 ## Now Playing bar
 ![np-bar](https://github.com/user-attachments/assets/a0d26f39-08a4-49f8-bfc0-59c2ec3bba33)
 <br>
