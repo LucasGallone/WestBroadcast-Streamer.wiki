@@ -10,7 +10,7 @@ To ensure that alerts are sent correctly, be sure to configure the sending rules
 
 | Option | Description |
 | --- | --- |
-| `Enable SMTP service` | Allows you to disable or enable the SMTP service used to send alert emails. |
+| `Enable SMTP service` | Allows you to enable or disable the SMTP service used to send alert emails. |
 | `SMTP Host` | In this field, indicate the hostname used by your email provider for the SMTP service. <br> If you don't know it, a quick search online will most likely help you to find it. |
 | `SMTP Port` | Indicate the port used by your email provider for the SMTP serivce. <br> If you don't know it, a quick search online will most likely help you to find it. |
 | `SMTP Username` | Indicate your SMTP username. <br> This is usually the part of your email address that comes before the @ symbol. <br> <br> For example, if your email address is "ipaudio-alerts@myradiostation.com", your username is most likely "ipaudio-alerts". |
