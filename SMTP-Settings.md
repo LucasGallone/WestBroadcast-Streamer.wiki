@@ -1,5 +1,6 @@
 This section allows you to configure the sender account that will be used to send alert emails to up to four different recipients.
 <br>
+<br>
 To ensure that alerts are sent correctly, be sure to configure the sending rules for the desired sources on the main page of the interface.
 
 ***
