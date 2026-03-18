@@ -20,8 +20,9 @@ You can force playback of a specific source by clicking the "Force Source" butto
 <br>
 <br>
 The white bars on the VU meters (disabled by default) are indicators that show the maximum dB level reached by the source. 
-<br>
-<br>
+
+***
+
 | Sources Status | Description |
 | --- | --- |
 | `PLAYING` | The source is the one currently being played by the decoder and heard through the audio output. |
@@ -44,8 +45,9 @@ The name of the currently playing song is displayed in parentheses, if it is inc
 <br>
 <br>
 This is where you can configure the main source as well as the two backup sources.
-<br>
-<br>
+
+***
+
 | Option | Description |
 | --- | --- |
 | `Type` | Allows you to choose whether to configure the source as an IP stream, an RTP stream, an audio device input, a local file (backup loop stored on the host computer), a file located in the "Backup Audio Files" directory, or a test tone. <br> <br> Depending on your choice, you will be asked to provide information specific to the source type. |
@@ -64,8 +66,9 @@ This is where you can configure the main source as well as the two backup source
 This section allows you to configure the audio output, gain, and buffer.
 <br>
 It also lets you adjust the silence detection thresholds, as well as the recovery thresholds used to determine when a silent source is functional again.
-<br>
-<br>
+
+***
+
 | Option | Description |
 | --- | --- |
 | `Output Device` | Allows you to select the device you want to use for audio output. <br> The list is sorted alphabetically and by audio engine type (e.g. MME). |
