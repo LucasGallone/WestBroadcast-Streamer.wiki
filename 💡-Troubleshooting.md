@@ -18,15 +18,10 @@
 -> This may indicate that your sound card is having trouble handling the current buffer size.
 <br>
 <br>
-On the main page, in the "Audio Output / Loss & Recovery" section, increase the "Output Buffer (ms)" value and see if the problem goes away.
-<br>
-<br>
-It is recommended to use a value of at least 1000 ms.
+On the main page, in the "Audio Output / Loss & Recovery" section, increase the "Output Buffer (ms)" value and see if the problem goes away. It is recommended to use a value of at least 1000 ms.
 <br>
 <br>
 The problem may also be caused by excessive CPU load that your machine cannot handle. Check your machine's performance.
-<br>
-<br>
 Also, make sure this problem is not coming from the source itself, especially if it's an IP stream!
 
 ***
