@@ -20,6 +20,7 @@
 <br>
 On the main page, in the "Audio Output / Loss & Recovery" section, increase the "Output Buffer (ms)" value and see if the problem goes away.
 <br>
+<br>
 It is recommended to use a value of at least 1000 ms.
 
 ***
@@ -50,6 +51,7 @@ Please wait for 90 seconds, then try logging in again.
 <br>
 <br>
 -> Don't panic. You can find and change your password by opening the config.json file in the root directory of your decoding using Notepad.
+<br>
 <br>
 Obviously, this requires access to the host machine. You cannot reset your password through the interface.
 
