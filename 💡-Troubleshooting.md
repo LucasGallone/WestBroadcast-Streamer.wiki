@@ -60,7 +60,7 @@ Obviously, this requires access to the host machine. You cannot reset your passw
 • <b>🤔 What are the hardware requirements for running WestBroadcast Streamer?</b>
 <br>
 <br>
--> WestBroadcast Streamer should work on almost any computer, as long as you're using Python 3.10 or a newer version.
+-> WestBroadcast Streamer should work on almost any machine, as long as you're using Python 3.10 or a newer version.
 <br>
 The decoder uses very few CPU and RAM resources. Give it a try and see if it works properly!
 <br>
