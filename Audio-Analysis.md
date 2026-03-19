@@ -1,11 +1,11 @@
-This section includes several tools that allow you to analyze your decoder's audio output in various ways.
+This section includes several tools that allow you to analyze your decoder's audio output in various ways:
 <br>
 <br>
-• In "Waveform" mode, with multiple timescales from 180ms to 10 seconds,
+• In "Waveform" mode, with multiple timescales from 180ms to 10 seconds.
 <br>
-• In "FFT" mode, using a spectrum display,
+• In "FFT" mode, using a spectrum display.
 <br>
-• In "RTA" mode, using an octave bands display,
+• In "RTA" mode, using an octave bands display.
 <br>
 • In "Analog VU Meter" mode, for vintage enthusiasts.
 <br>
