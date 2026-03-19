@@ -10,7 +10,7 @@ This section includes several tools that allow you to analyze your decoder's aud
 • In "Analog VU Meter" mode, for vintage enthusiasts.
 <br>
 <br>
-Note: Using these tools increases the CPU load on the host computer.
+Note: Using these tools increases the CPU load on the host machine.
 <br>
 To simply stop the scan or closing the section window will restore normal CPU usage.
 
