@@ -32,6 +32,8 @@ If you receive a test email, it means the service is configured correctly and yo
 <br> <br>
 If the test fails, a detailed error message will appear. In this case, please check your configuration details and try again.
 
+<img src="https://github.com/user-attachments/assets/850d4e77-7f15-48a4-a55d-1eef017a2d30" width="800">
+
 ***
 
 <b>IMPORTANT NOTICE: If you have enabled the SMTP service, NEVER send your server configuration file to anyone.
