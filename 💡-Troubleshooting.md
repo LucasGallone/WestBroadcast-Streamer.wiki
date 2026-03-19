@@ -9,8 +9,9 @@
 2 - Make sure your firewall isn't blocking outgoing connections from Python.
 <br>
 3 - If the source is an IP stream, verify that the link is valid using a standard audio player, such as VLC or Foobar2000.
-<br>
-<br>
+
+***
+
 • <b>🤔 I hear crackling or brief interruptions in the audio.</b>
 <br>
 <br>
@@ -20,8 +21,9 @@
 On the main page, in the "Audio Output / Loss & Recovery" section, increase the "Output Buffer (ms)" value and see if the problem goes away.
 <br>
 It is recommended to use a value of at least 1000 ms.
-<br>
-<br>
+
+***
+
 • <b>🤔 The current song title isn't showing up on my IP Stream source.</b>
 <br>
 <br>
@@ -29,8 +31,9 @@ It is recommended to use a value of at least 1000 ms.
 <br>
 <br>
 If you notice that the IP stream is sending this type of metadata and it appears in a standard player, feel free to open an "issue" and include the link to the stream in question, so I can investigate.
-<br>
-<br>
+
+***
+
 • <b>🤔 I can no longer log in to the web interface after three failed attempts.</b>
 <br>
 <br>
@@ -40,16 +43,18 @@ It's a security measure that temporarily blocks access to the interface for 90 s
 <br>
 <br>
 Please wait for 90 seconds, then try logging in again.
-<br>
-<br>
+
+***
+
 • <b>🤔 I forgot my account password! What should I do?</b>
 <br>
 <br>
 -> Don't panic. You can find and change your password by opening the config.json file in the root directory of your decoding using Notepad.
 <br>
 Obviously, this requires access to the host machine. You cannot reset your password through the interface.
-<br>
-<br>
+
+***
+
 • <b>🤔 What are the hardware requirements for running WestBroadcast Streamer?</b>
 <br>
 <br>
