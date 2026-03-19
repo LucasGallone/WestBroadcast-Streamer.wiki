@@ -14,6 +14,9 @@ To add an audio file to the directory, click “Browse...” and select the file
 A progress bar will show the upload progress. You should then see a message confirming the upload, and the file should appear in the directory.
 <br>
 <br>
+The file will then be located in the "backup-audio-files" subfolder within the folder containing your decoder files on the host machine.
+<br>
+<br>
 Supported file formats are: .mp3, .wav, .ogg, .aac, .flac, and .m4a.
 
 <img src="https://github.com/user-attachments/assets/7baed002-611b-4003-80db-3f72f1fba4e9" width="600">
