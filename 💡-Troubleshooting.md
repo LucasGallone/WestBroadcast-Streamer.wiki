@@ -9,6 +9,8 @@
 2 - Make sure the firewall isn't blocking outgoing connections from Python on the host machine.
 <br>
 3 - If the source is an IP stream, verify that the link is valid using a standard audio player, such as VLC or Foobar2000.
+<br>
+4 - Check your Python installation. If necessary, try reinstalling it, <b>by making sure to check the "Add Python to PATH" box.</b>
 
 ***
 
