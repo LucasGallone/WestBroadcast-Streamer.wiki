@@ -1,4 +1,8 @@
-# WestBroadcast Streamer Wiki
+<h1 align="left">
+  <span>WestBroadcast Streamer Wiki</span>
+  <img src="https://github.com/user-attachments/assets/c6e790b4-4b41-4e2a-8a4e-24057b910cb3" width="40" align="right">
+</h1>
+
 This is the Wiki for WestBroadcast Streamer.
 <br>
 Here, you will find all the details you need to set up the decoder, as well as information about its various features.
