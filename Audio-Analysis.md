@@ -12,7 +12,7 @@ This section includes several tools that allow you to analyze your decoder's aud
 <br>
 Note: Using these tools increases the CPU load on the host machine.
 <br>
-To simply stop the scan or closing the section window will restore the CPU load to normal levels.
+To simply stop the analysis or closing the section window will restore the CPU load to normal levels.
 
 ***
 
