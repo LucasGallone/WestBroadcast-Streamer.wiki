@@ -31,3 +31,5 @@ Any quality feedback about regarding other operating systems is welcome!
 • [Logs](https://github.com/LucasGallone/WestBroadcast-Streamer/wiki/Logs)
 <br>
 • [Restart / Restore](https://github.com/LucasGallone/WestBroadcast-Streamer/wiki/Restart-%E2%80%90-Restore)
+<br>
+• [💡 Troubleshooting](https://github.com/LucasGallone/WestBroadcast-Streamer/wiki/%F0%9F%92%A1-Troubleshooting)
