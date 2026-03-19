@@ -78,3 +78,15 @@ It also lets you adjust the silence detection thresholds, as well as the recover
 | `Loss Timeout (s)` | This is the amount of time (in seconds) that the silence detector will wait before determining that a source is silent, if the dB levels are below the loss threshold, and taking the necessary actions based on the rules specified by the user. <br> <br> The default value (10) is generally ideal for reliable detection while avoiding false positives. |
 | `Recovery Threshold (dB)` | As soon as the levels of the previously silent source exceed this threshold, the silence detector considers the source to be functional again, while taking into account the value specified in "Recovery Timeout". <br> <br> The default value (-35) is generally ideal for reliable recovery detection while avoiding false positives. |
 | `Recovery Timeout (s)` | This is the amount of time (in seconds) that the silence detector will wait before determining that the previously silent source has recovered, while taking into account the value specified in "Recovery Threshold". <br> <br> The default value (5) is generally ideal for reliable recovery detection while avoiding false positives. |
+
+***
+An example of an alert email sent when no audio is detected on a source:
+<br>
+<br>
+<img src="https://github.com/user-attachments/assets/ce162e1f-a2fe-46d8-9b96-f472f5a85d31" width="850">
+<br>
+<br>
+Then, the next email indicates that the source is recovered:
+<br>
+<br>
+<img src="https://github.com/user-attachments/assets/74cc4cd8-98a1-4160-af84-0d0cb3f512f5" width="850">
