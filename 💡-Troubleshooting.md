@@ -53,7 +53,7 @@ Please wait for 90 seconds, then try logging in again.
 -> Don't panic. You can find and change your password by opening the config.json file in the root directory of your decoding using Notepad.
 <br>
 <br>
-Obviously, this requires access to the host machine. You cannot reset your password through the interface.
+Obviously, this requires access to the host machine. You cannot reset your password through the web interface.
 
 ***
 
