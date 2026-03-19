@@ -1,4 +1,4 @@
-This section allows you to configure access to the web server and other related features.
+This section allows you to configure access to the webserver and other related features.
 
 ***
 
