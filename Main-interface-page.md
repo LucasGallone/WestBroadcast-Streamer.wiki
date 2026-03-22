@@ -41,7 +41,7 @@ The "Now Playing" bar displays the currently playing stream or the type of sourc
 <br>
 The name of the currently playing song is displayed in parentheses, if it is included in the IP stream's metadata.
 ## Sources configuration
-![sources-config](https://github.com/user-attachments/assets/cedde782-0b6c-4e92-a46a-e7f239add392)
+![config-sources-new](https://github.com/user-attachments/assets/706cf5df-418d-4ff0-8183-82cbce879051)
 <br>
 <br>
 This is where you can configure the main source as well as the two backup sources.
@@ -58,6 +58,10 @@ This is where you can configure the main source as well as the two backup source
 | `Export only when played` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Enable text file generation only if the source is currently playing. <br> This is useful if you want to use the same path for all sources.
 | `Normalize letters with accents` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Replaces accented letters with unaccented letters. <br> This is useful if you want to use the text file in a software that does not support accented letters. |
 | `Convert all letters to uppercase` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Replaces all lowercase letters with uppercase letters. |
+| `Limit to 64 characters for Radiotext (RDS)` | This option limits the text file so that it never exceeds 64 characters, which is the technical display limit for the Radiotext feature (RDS - Radio Data System). <br> <br> Truncation will occur starting at the 61st character, and " ... " will be added from that point onward. |
+| `Radiotext+ tags for Stereo Tool (Artist/Title)` | This allows you to format the text file to include the Radiotext+ "Artist" and Title" tags compatible with Stereo Tool (Created by Thimeo). <br> <br> For instructions on how to feed a Radiotext with this type of file, please refer to the Stereo Tool documentation. |
+| `Format used by source metadata` | `Appears only when the "Radiotext+ tags for Stereo Tool" feature is enabled.` <br> <br> Specify the text format used in your IP stream's metadata: either "Artist - Title" or "Title - Artist". <br> This determines the placement of Radiotext+ tags. |
+| `Separator used between artist and title` | `Appears only when the "Radiotext+ tags for Stereo Tool" feature is enabled.` <br> <br> Specify the character used to separate the artist name and title in your IP stream's metadata. <br> This determines the placement of Radiotext+ tags. |
 | `Send email alerts when...` | Enables the sending of alert emails if an anomaly is detected on the specified source. <br> For this option to work, you must have configured the sending account and the list of recipients in "SMTP Settings". <br> <br> `This source is silent` -> When this box is checked, an alert email will be sent as soon as the source is detected as silent, based on your silence detector settings. <br> <br> `This source is unreachable` -> When this box is checked, an alert email will be sent as soon as the source becomes unreachable (due to a streaming server outage for example). |
 ## Audio Output / Loss & Recovery
 ![audio-out](https://github.com/user-attachments/assets/948ebb71-42ff-47c5-854c-63d6d56c2c99)
