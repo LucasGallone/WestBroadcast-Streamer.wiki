@@ -1,6 +1,6 @@
 WestBroadcast Streamer includes a backup audio file directory with an upload server.
 <br>
-This allows you to remotely upload a backup audio file to the host computer.
+This allows you to remotely upload a backup audio file to the host computer (in the "backup-audio-files" subcarrier of the decoder folder). 
 <br>
 <br>
 A backup audio file is useful in case the Internet connection at the location where your decoder is located fails.
