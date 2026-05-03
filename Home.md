@@ -13,7 +13,7 @@ This software has been tested on multiple computers running on Windows 10 and Wi
 The project is not yet functional on Linux. Optimizations need to be made in this regard.
 <br>
 <br>
-Any quality feedback about regarding other operating systems is welcome!
+Any feedback regarding other operating systems is welcome!
 
 ## Wiki Sections
 • [Main interface page](https://github.com/LucasGallone/WestBroadcast-Streamer/wiki/Main-interface-page)
