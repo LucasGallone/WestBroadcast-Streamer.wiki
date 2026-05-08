@@ -10,7 +10,7 @@ Here, you will find all the details you need to set up the decoder, as well as i
 ## Compatibility
 This software has been tested on multiple computers running on Windows 10 and Windows 11, with success.
 <br>
-The project is not yet functional on Linux. Optimizations need to be made in this regard.
+<b>The project is not yet functional on Linux. Optimizations need to be made in this regard.</b>
 <br>
 <br>
 Any feedback regarding other operating systems is welcome!
