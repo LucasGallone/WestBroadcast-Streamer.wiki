@@ -41,7 +41,7 @@ The "Now Playing" bar displays the currently playing stream or the type of sourc
 <br>
 The name of the currently playing song is displayed in parentheses, if it is included in the IP stream's metadata.
 ## Sources configuration
-![config-sources-new](https://github.com/user-attachments/assets/706cf5df-418d-4ff0-8183-82cbce879051)
+<img width="1771" alt="dashboard-sources-cfg" src="https://github.com/user-attachments/assets/fdb18d05-5dbc-4e1c-8618-44eb782b2c1e" />
 <br>
 <br>
 This is where you can configure the main source as well as the two backup sources.
@@ -53,8 +53,9 @@ This is where you can configure the main source as well as the two backup source
 | `Type` | Allows you to choose whether to configure the source as an IP stream, an RTP stream, an audio device input, a local file (backup loop stored on the host computer), a file located in the "Backup Audio Files" directory, or a test tone. <br> <br> Depending on your choice, you will be asked to provide information specific to the source type. |
 | `Input Gain (dB)` | Allows you to decrease or increase the audio gain (in decibels) of your source. <br> This is useful if you feel that the source volume is too loud or too soft. |
 | `Buffer Size (KB)` | Allows you to specify a buffer size in kilobytes. In general, the default value (1024) works just fine. <br> Only change this value if you know what you're doing. |
-| `Export "Currently Playing" info to text file` | `Available only when "IP Stream" type is selected.` <br> <br> Exports the "Currently Playing" information from the IP stream metadata, if available, as a text file on the host machine. |
-| `Export Path` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Allows you to specify the path where you want to save the text file containing the current song title. <br> (Example: D:\streamer-main.txt)
+| `Enable "Currently Playing" Metadata Export` | `Available only when "IP Stream" type is selected.` <br> <br> Exports the "Currently Playing" information from the IP stream metadata, if available, as a text file on the host machine, or via ASCII over TCP to feed an RDS encoder. |
+| `Enable Method` | `Available only when "IP Stream" type is selected.` <br> <br> Exports the "Currently Playing" information from the IP stream metadata, if available, as a text file on the host machine, or via ASCII over TCP to feed an RDS encoder. |
+| `Export Path` | `Appears only when the "Currently Playing" export feature to text file is enabled.` <br> <br> Allows you to specify the path where you want to save the text file containing the current song title. <br> (Example: D:\streamer-main.txt)
 | `Export only when played` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Enable text file generation only if the source is currently playing. <br> This is useful if you want to use the same path for all sources.
 | `Normalize letters with accents` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Replaces accented letters with unaccented letters. <br> This is useful if you want to use the text file in a software that does not support accented letters. |
 | `Convert all letters to uppercase` | `Appears only when the "Currently Playing" export feature is enabled.` <br> <br> Replaces all lowercase letters with uppercase letters. |
@@ -63,6 +64,11 @@ This is where you can configure the main source as well as the two backup source
 | `Format used by source metadata` | `Appears only when the "Radiotext+ tags for Stereo Tool" feature is enabled.` <br> <br> Specify the text format used in your IP stream's metadata: either "Artist - Title" or "Title - Artist". <br> This determines the placement of Radiotext+ tags. |
 | `Separator used between artist and title` | `Appears only when the "Radiotext+ tags for Stereo Tool" feature is enabled.` <br> <br> Specify the character used to separate the artist name and title in your IP stream's metadata. <br> This determines the placement of Radiotext+ tags. |
 | `Send email alerts when...` | Enables the sending of alert emails if an anomaly is detected on the specified source. <br> For this option to work, you must have configured the sending account and the list of recipients in "SMTP Settings". <br> <br> `This source is silent` -> When this box is checked, an alert email will be sent as soon as the source is detected as silent, based on your silence detector settings. <br> <br> `This source is unreachable` -> When this box is checked, an alert email will be sent as soon as the source becomes unreachable (due to a streaming server outage for example). |
+
+### ASCII over TCP Output
+<img width="600" alt="ascii-cfg2" src="https://github.com/user-attachments/assets/f686c4aa-affb-4bb6-989c-22c94e8a0864" />
+
+
 ## Audio Output / Loss & Recovery
 ![audio-out](https://github.com/user-attachments/assets/948ebb71-42ff-47c5-854c-63d6d56c2c99)
 <br>
