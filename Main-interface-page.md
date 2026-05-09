@@ -50,7 +50,7 @@ This is where you can configure the main source as well as the two backup source
 
 | Option | Description |
 | --- | --- |
-| `Type` | Allows you to choose whether to configure the source as an IP stream, an RTP stream, an audio device input, a local file (backup loop stored on the host computer), a file located in the "Backup Audio Files" directory, or a test tone. <br> <br> Depending on your choice, you will be asked to provide information specific to the source type. |
+| `Type` | Allows you to choose whether to configure the source as an IP stream, an RTP stream (via SDP file and MPEG-TS encapsulation), an audio device input, a local file (backup loop stored on the host computer), a file located in the "Backup Audio Files" directory, or a test tone. <br> <br> Depending on your choice, you will be asked to provide information specific to the source type. |
 | `Input Gain (dB)` | Allows you to decrease or increase the audio gain (in decibels) of your source. <br> This is useful if you feel that the source volume is too loud or too soft. |
 | `Buffer Size (KB)` | Allows you to specify a buffer size in kilobytes. In general, the default value (1024) works just fine. <br> Only change this value if you know what you're doing. |
 | `Enable "Currently Playing" Metadata Export` | `Available only when "IP Stream" type is selected.` <br> <br> Exports the "Currently Playing" information from the IP stream metadata, if available, as a text file on the host machine, or via ASCII over TCP to feed an RDS encoder. |
@@ -66,8 +66,18 @@ This is where you can configure the main source as well as the two backup source
 | `Send email alerts when...` | Enables the sending of alert emails if an anomaly is detected on the specified source. <br> For this option to work, you must have configured the sending account and the list of recipients in "SMTP Settings". <br> <br> `This source is silent` -> When this box is checked, an alert email will be sent as soon as the source is detected as silent, based on your silence detector settings. <br> <br> `This source is unreachable` -> When this box is checked, an alert email will be sent as soon as the source becomes unreachable (due to a streaming server outage for example). |
 
 ### ASCII over TCP Output
+When the selected export method is "Raw ASCII over TCP", you can configure this service by clicking the "Configure ASCII over TCP Output" button.
+
 <img width="600" alt="ascii-cfg2" src="https://github.com/user-attachments/assets/f686c4aa-affb-4bb6-989c-22c94e8a0864" />
 
+
+| Parameter | Description |
+| --- | --- |
+| `Target IP Address` | In this field, indicate the IP address of your RDS encoder. |
+| `Target Port` | In this field, specify the port to use for sending the ASCII transmission to your RDS encoder. |
+| `Prefix Format` | Select the prefix to use based on the brand of your RDS encoder. If your RDS encoder's brand is not listed, you can specify a custom prefix. |
+
+- - -
 
 ## Audio Output / Loss & Recovery
 ![audio-out](https://github.com/user-attachments/assets/948ebb71-42ff-47c5-854c-63d6d56c2c99)
